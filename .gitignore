@@ -1,0 +1,10 @@
+.env
+config.local.json
+__pycache__/
+*.pyc
+logs/
+state.json
+.DS_Store
+.idea/
+.vscode/
+*.log
