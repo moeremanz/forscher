@@ -1,5 +1,6 @@
 .env
 config.local.json
+config.json
 __pycache__/
 *.pyc
 logs/

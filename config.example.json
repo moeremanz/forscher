@@ -24,14 +24,14 @@
   "llm": {
     "provider": "orcarouter",
     "base_url": "https://api.orcarouter.ai/v1",
-    "api_key": "sk-orca-AN2TiQZtXaX2a5YLdCSo13uI2c74gWJADf3UEPTy1W9",
+    "api_key": "YOUR_ORCAROUTER_API_KEY",
     "model": "deepseek/deepseek-v4-flash",
     "max_tokens": 2048,
     "temperature": 0.3
   },
 
   "telegram": {
-    "bot_token": "7819700913:AAEx-JFKqGb5e_4q4MDctB0NR72fH6VqErw",
+    "bot_token": "YOUR_TELEGRAM_BOT_TOKEN",
     "chat_id": "1228557174"
   },
 
